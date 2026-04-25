@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop - Urban Threads</title>
+  </head>
+  <body class="bg-gray-50 min-h-screen">
+    <div id="navbar-container"></div>
+    
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="flex justify-between items-end border-b border-gray-200 pb-4 mb-8">
+        <h1 class="text-3xl font-bold text-gray-900">Products</h1>
+      </div>
+      
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- products injected here -->
+        <div class="col-span-full py-12 text-center text-gray-500" id="loading-indicator">
+          Loading products...
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="/src/shop.js"></script>
+  </body>
+</html>

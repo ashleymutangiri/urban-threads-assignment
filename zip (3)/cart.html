@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart - Urban Threads</title>
+  </head>
+  <body class="bg-gray-50 min-h-screen">
+    <div id="navbar-container"></div>
+    
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <h1 class="text-3xl font-bold text-gray-900 mb-8">Shopping Cart</h1>
+      
+      <div id="unauthenticated-message" class="hidden text-center py-12">
+        <p class="text-gray-500 text-lg mb-4">Please log in to view your cart.</p>
+        <a href="/login.html" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700">Login</a>
+      </div>
+
+      <div id="cart-content" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-8">
+          <ul id="cart-items-list" class="divide-y divide-gray-200 border-t border-b border-gray-200">
+            <!-- Cart items will be injected here -->
+          </ul>
+        </div>
+        <div class="lg:col-span-4">
+          <div class="bg-white px-4 py-6 sm:px-6 rounded-lg shadow-sm border border-gray-200">
+            <h2 class="text-lg font-medium text-gray-900">Order summary</h2>
+            <dl class="mt-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <dt class="text-sm text-gray-600">Subtotal</dt>
+                <dd class="text-sm font-medium text-gray-900" id="cart-subtotal">$0.00</dd>
+              </div>
+              <div class="flex items-center justify-between border-t border-gray-200 pt-4">
+                <dt class="text-base font-medium text-gray-900">Order total</dt>
+                <dd class="text-base font-medium text-gray-900" id="cart-total">$0.00</dd>
+              </div>
+            </dl>
+            <div class="mt-6">
+              <button type="button" class="w-full bg-indigo-600 border border-transparent rounded-md shadow-sm py-3 px-4 text-base font-medium text-white hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-50 focus:ring-indigo-500">
+                Checkout
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <script type="module" src="/src/cart.js"></script>
+  </body>
+</html>
